@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APITempoDIO", "APITempoDIO\APITempoDIO.csproj", "{B3FE83CE-9D55-444E-9EF2-333535BF85DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3FE83CE-9D55-444E-9EF2-333535BF85DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3FE83CE-9D55-444E-9EF2-333535BF85DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3FE83CE-9D55-444E-9EF2-333535BF85DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3FE83CE-9D55-444E-9EF2-333535BF85DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B03F2CC2-90D3-460E-A18F-A4D94BFEF985}
+	EndGlobalSection
+EndGlobal
