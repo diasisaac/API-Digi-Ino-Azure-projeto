@@ -24,5 +24,5 @@ steps:
 - script: dotnet restore $(solution)
   displayName: 'Run a one-line script'
 
-- script: donet build $(solution) --configuration $(buildConfiguration)
+- script: dotnet build $(solution) --configuration $(buildConfiguration)
   displayName: 'Build Solution'
