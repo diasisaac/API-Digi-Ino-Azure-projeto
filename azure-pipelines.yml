@@ -15,10 +15,14 @@ variables:
   buildConfiguration: 'Release'
   
 steps:
-- script: echo Hello, world!
+- task: UseDotNet@2
+  displayName: 'Instal .Net SDK'
+  inputs:
+    packageType: 'sdk'
+    version: '8.x'
+
+- script: dotnet restore $(solution)
   displayName: 'Run a one-line script'
 
-- script: |
-    echo Add other tasks to build, test, and deploy your project.
-    echo See https://aka.ms/yaml
-  displayName: 'Run a multi-line script'
+- script: donet build $(solution) --configuration $(buildConfiguration)
+  displayName: 'Build Solution'
