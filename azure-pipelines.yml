@@ -10,7 +10,7 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  solution: '*.sln'
+  solution: './APITempoDIO/APITempoDIO/*.sln'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
   
